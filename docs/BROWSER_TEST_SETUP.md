@@ -74,7 +74,7 @@ matching builds with the install command is safe.
 ## Run and verify
 
 The integrated corner suite also needs Node.js 24+ and the locked development
-dependencies. `npm ci` installs Playwright 1.63.0 (matching Python) and pngjs;
+dependencies. `npm ci` installs Playwright 1.66.0 (matching Python) and pngjs;
 neither is used by the running application. Both clients share the installed
 browser builds when `PLAYWRIGHT_BROWSERS_PATH` is the same.
 
@@ -117,7 +117,7 @@ an override. Do not add a `/tmp` library override to your shell startup files.
 ### Pages CI container
 
 The Pages workflow's three browser jobs use the official
-`mcr.microsoft.com/playwright/python:v1.63.0-noble` image, pinned by digest in
+`mcr.microsoft.com/playwright/python:v1.66.0-noble` image, pinned by digest in
 [pages.yml](../.github/workflows/pages.yml). The image supplies browser binaries
 and their Linux libraries at `/ms-playwright`; jobs install the locked Node and
 Python packages but do not run `playwright install --with-deps`.
