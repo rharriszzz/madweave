@@ -74,7 +74,7 @@ matching builds with the install command is safe.
 ## Run and verify
 
 The integrated corner suite also needs Node.js 24+ and the locked development
-dependencies. `npm ci` installs Playwright 1.63.0 (matching Python) and pngjs;
+dependencies. `npm ci` installs Playwright 1.66.0 (matching Python) and pngjs;
 neither is used by the running application. Both clients share the installed
 browser builds when `PLAYWRIGHT_BROWSERS_PATH` is the same.
 
@@ -117,7 +117,7 @@ an override. Do not add a `/tmp` library override to your shell startup files.
 ### Ubuntu 26.04 browser CI
 
 The Pages and restored-controls jobs run on Ubuntu 26.04 (Resolute) and use
-Microsoft’s Ubuntu 26.04 Playwright Python image, `v1.63.0-resolute`, pinned by
+Microsoft’s Ubuntu 26.04 Playwright Python image, `v1.66.0-resolute`, pinned by
 digest in both workflows. The image contains the browser binaries and their
 Linux libraries at `/ms-playwright`. Keep the image version aligned with the
 Playwright pins in `package-lock.json` and `requirements-dev.txt`.

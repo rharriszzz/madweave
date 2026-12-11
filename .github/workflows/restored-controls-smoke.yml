@@ -20,7 +20,7 @@ jobs:
     # setup-python mounts the host tool cache, so match the container release.
     runs-on: ubuntu-26.04
     container:
-      image: mcr.microsoft.com/playwright/python:v1.63.0-resolute@sha256:26b40009555f399ba9b6a2260e8c2896a2f086bf8e7ce3daf27ea85f03c26368
+      image: mcr.microsoft.com/playwright/python:v1.66.0-resolute@sha256:73e83cde05efdacc086fca2b01b9b046ee52ad957c900e10586336d30a1d7cfd
       options: --ipc=host
     strategy:
       fail-fast: false
